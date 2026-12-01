@@ -1,0 +1,57 @@
+/* JoEnglish: navy, verde CTA e azzurro del sito. Titoli Gochi Hand, testo Poppins. Niente tema scuro. */
+html:root:root{
+  --bg:#f4f9fd; --card:#ffffff; --ink:#132883; --muted:#4a5785; --line:#dbe6f3;
+  --accent:#132883; --accent-soft:#eef6fd; --hot:#15CD91; --hot-soft:#e7faf3;
+  --warm:#2BB6F3; --warm-soft:#e9f7fe; --verde:#15CD91; --sky:#2BB6F3; --giallo:#fff3b0; --radius:16px;
+  color-scheme:light;
+}
+body{background:var(--bg);font-family:"Poppins",ui-sans-serif,-apple-system,"Segoe UI",system-ui,sans-serif;color:var(--ink)}
+header button.ghost{display:none}
+header{background:var(--ink);color:#fff;border-radius:var(--radius);padding:26px 28px 22px;margin-bottom:0;border:0;
+  background-image:radial-gradient(circle at 92% 10%,rgba(43,182,243,.35) 0,transparent 42%),radial-gradient(circle at 70% 120%,rgba(21,205,145,.28) 0,transparent 45%)}
+h1{font-family:"Gochi Hand","Poppins",cursive;font-size:40px;font-weight:400;letter-spacing:0;color:#fff;line-height:1.1}
+h1::before{content:"joenglish \00d7  nam studio";display:block;font-family:"Poppins",sans-serif;font-size:11px;font-weight:600;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--verde);margin-bottom:8px}
+header .sub{color:#cdd6f5}
+h2,.lt h2,.lt h3{font-family:"Poppins",ui-sans-serif,system-ui,sans-serif;font-weight:700;color:var(--ink)}
+.tile{background:#fff;border-color:transparent;border-radius:var(--radius)}
+.tile .n{color:var(--ink);font-weight:700}
+.panel{background:#fff;box-shadow:0 1px 0 var(--line);border-radius:var(--radius)}
+.lt{background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+.lt .kick{color:var(--sky);font-weight:700}
+.lt .box{background:var(--accent-soft);border-color:transparent;border-radius:10px}
+.lt .bar .tr{background:#e8eef7}
+.lt .bar .tr i{background:var(--sky)}
+.lt .bar.noi .tr i{background:var(--verde)}
+.lt mark{background:var(--giallo);padding:0 3px;border-radius:3px}
+.intro{background:var(--verde);color:var(--ink);border-radius:var(--radius);padding:18px 22px;margin:10px 0 18px}
+.intro p{margin:0;max-width:86ch;font-size:16px;line-height:1.55}
+.intro b{color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+button:not(.ghost),.btn{border-radius:999px}
+select,input[type=search],input[type=number]{border-radius:999px!important}
+a{color:#1a7fb8}
+
+/* telefono */
+@media (max-width:640px){
+  .wrap{padding:12px 12px 56px}
+  header{padding:20px 18px 16px}
+  h1{font-size:30px}
+  .sub{font-size:12px}
+  .tiles{grid-template-columns:repeat(3,1fr);gap:6px;margin:14px 0}
+  .tile{padding:9px 10px}
+  .tile .n{font-size:18px}
+  .tile .l{font-size:10.5px;line-height:1.25}
+  .intro{padding:14px 16px;margin:10px 0 12px}
+  .intro p{font-size:14px;line-height:1.5}
+  .wrap .lt{padding:16px 14px 4px}
+  .wrap .lt h2{font-size:21px;line-height:1.2}
+  .wrap .lt h3{font-size:17px;margin-top:20px}
+  .wrap .lt p,.wrap .lt .apre,.wrap .lt ol{font-size:14px}
+  .wrap .lt .cols{grid-template-columns:1fr;gap:8px}
+  .wrap .lt .box{padding:11px 12px}
+  .barra{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .barra select,.barra input[type=search]{width:100%;min-width:0;font-size:13px}
+  .barra input[type=search],.barra .mini,.barra button{grid-column:1/-1}
+  h2{font-size:18px}
+}

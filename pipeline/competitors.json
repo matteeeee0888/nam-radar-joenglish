@@ -1,0 +1,402 @@
+{
+ "_nota": "Mercato dei corsi di inglese per italiani adulti su Meta. Set trovato il 01/12/2026 per parola chiave (tools/scopri.py su keywords.txt, 15 parole) e per marchio (tools/valuta.py su marchi.txt, 32 nomi). Tenuti solo quelli con inserzioni attive in Italia. Il 01/12/2026 allargato alle offerte simili a JoEnglish (challenge, dirette, masterclass, abbonamenti: keywords-offerte.txt) e a Inglese Per Negati, raccolto con lo storico perche' oggi e' spento.",
+ "_scartati": {
+  "Babbel, Duolingo, Busuu, italki, Wall Street English, British Council, John Peter Sloan, EF Education First, Gymglish, MosaLingua, ELSA Speak, Speak, Open English, Kaplan, Inglese Smart, Speak Up, English Up, Lingokids, Engoo, Promova": "Nessuna inserzione attiva in Italia al 01/12/2026.",
+  "British School (Carbonia, Padova, Castelfranco, Valdagno, San Giuseppe Vesuviano), Oxford College Mita Rende, Wall Street Carpi, Madrelingua Corner Bergamo, Kids&Us Frosinone, Atlas Language School": "Scuole fisiche locali: comprano il loro bacino, non il mercato online nazionale.",
+  "Audible, FisioMaster, You Can Camp, F. Balducci, Expert DI LELLA, Informattiva, Vega Formazione, Viaggiadessoperchepoi, Cultural Care Au Pair, ESL, Educational Games, Book&Audio Language Club, Laboratorio Apprendimento": "Escono per parola chiave ma vendono altro (audiolibri, formazione generica, viaggi, au pair, giochi).",
+  "Lingoda": "Una sola inserzione attiva: rumore."
+ },
+ "cliente": {
+  "brand": "JoEnglish",
+  "nome_esteso": "JoEnglish",
+  "page_id": "986203044571650",
+  "paesi": [
+   "IT"
+  ],
+  "mercato": "IT",
+  "dominio": "joenglish.namstudio.it",
+  "repo": "matteeeee0888/nam-radar-joenglish",
+  "titolo": "Radar ads inglese online Italia",
+  "ingresso": {
+   "bg": "#eef8fe",
+   "card": "#ffffff",
+   "ink": "#132883",
+   "muted": "#4a5785",
+   "line": "#d6e4f2",
+   "accent": "#15CD91",
+   "font": "Poppins"
+  },
+  "protetto": false
+ },
+ "temi": [
+  [
+   "Parlare e speaking",
+   "\\b(parla|parlare|speaking|conversazion|pronuncia|blocc|sbloc|fluent|scioltezza|accento)"
+  ],
+  [
+   "Grammatica e basi",
+   "\\b(grammatic|verbi|tempi verbali|present perfect|phrasal|vocabolar|parole|da zero|principiant|basi)"
+  ],
+  [
+   "Ascolto e film",
+   "\\b(ascolt|listening|capire|film|serie|netflix|canzon|podcast|sottotitol)"
+  ],
+  [
+   "Lavoro e carriera",
+   "\\b(lavoro|carriera|colloquio|business english|ufficio|riunion|cv\\b|promozion|clienti esteri)"
+  ],
+  [
+   "Certificazioni ed esami",
+   "\\b(certificaz|ielts|toefl|cambridge|first|b1\\b|b2\\b|c1\\b|esame|livello)"
+  ],
+  [
+   "Viaggi e vivere all'estero",
+   "\\b(viagg|vacanz|estero|londra|america|trasferir|vivere a|turist)"
+  ],
+  [
+   "Bambini e famiglia",
+   "\\b(bambin|figli|kids|ragazzi|scuola primaria|genitori)"
+  ]
+ ],
+ "leve": [
+  [
+   "Gratis o prova",
+   "\\b(gratis|gratuit|prova|free|lezione di prova|call gratuita|test gratuito)"
+  ],
+  [
+   "Prezzo",
+   "(\\b(al mese|euro|eur|sconto|offerta|prezzo|costa|\\d+ ?%)\\b|€)"
+  ],
+  [
+   "Tempo minimo",
+   "\\b(minuti al giorno|\\d+ minuti|in \\d+ giorni|in \\d+ settimane|velocemente|rapid|in poco tempo)"
+  ],
+  [
+   "Insegnante madrelingua",
+   "\\b(madrelingua|native|insegnant|tutor|teacher|docent)"
+  ],
+  [
+   "Intelligenza artificiale",
+   "\\b(intelligenza artificiale|ai\\b|ia\\b|chatbot|tutor ai|gpt)"
+  ],
+  [
+   "Metodo e personaggio",
+   "\\b(metodo|il mio metodo|ho imparato|la mia storia|segreto|trucco)"
+  ],
+  [
+   "Paura e vergogna",
+   "\\b(vergogn|paura|imbarazz|blocc|figuraccia|ansia|non riesci|non capisci)"
+  ],
+  [
+   "Testimonianze",
+   "\\b(studenti|recension|trustpilot|ce l ha fatta|risultat|storie)"
+  ],
+  [
+   "Scadenza",
+   "\\b(ultimi giorni|scade|solo fino|posti limitati|ultimi posti|entro|oggi)"
+  ]
+ ],
+ "competitors": [
+  {
+   "slug": "metodo-toddler",
+   "nome": "Metodo Toddler",
+   "page_id": "512494518621769",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Fabio Maccagnan: metodo 'come impara un bambino', challenge e corso."
+  },
+  {
+   "slug": "metodo-toddler-fabio",
+   "nome": "Metodo Toddler",
+   "page_id": "1999866856913740",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Fabio Maccagnan, fondatore: pagina satellite, si somma a Metodo Toddler. Challenge e '7 giorni'."
+  },
+  {
+   "slug": "yes-inglese",
+   "nome": "YES Inglese",
+   "page_id": "994084040611154",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Ale Dowling: '7 giorni per capire DAVVERO l'inglese'."
+  },
+  {
+   "slug": "spokency",
+   "nome": "Spokency",
+   "page_id": "949632481564073",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "'Sblocca il tuo inglese': speaking per adulti."
+  },
+  {
+   "slug": "i-speak-globish",
+   "nome": "I Speak Globish",
+   "page_id": "863337223829933",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Inglese 'globish' semplificato per italiani."
+  },
+  {
+   "slug": "normas-teaching",
+   "nome": "Norma's Teaching",
+   "page_id": "108654687431819",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Insegnante creator, corsi online da zero."
+  },
+  {
+   "slug": "inglese-per-negati",
+   "nome": "Inglese Per Negati",
+   "page_id": "125048204029607",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Nessuna ads attiva al 01/12/2026: si raccoglie anche lo storico (hook 'Scommessa', '100 parole', '13 anni di studi').",
+   "stato": "ALL"
+  },
+  {
+   "slug": "inglese-con-alice",
+   "nome": "Inglese con Alice",
+   "page_id": "1817546501723199",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Creator, esce su 'inglese per negati', 'inglese in 30 giorni', masterclass."
+  },
+  {
+   "slug": "lingua-chiara",
+   "nome": "Lingua Chiara",
+   "page_id": "1034177656443347",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Abbonamento, 'sbloccare l'inglese'."
+  },
+  {
+   "slug": "facilmente-inglese",
+   "nome": "Facilmente Inglese",
+   "page_id": "655181464499619",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Lezione gratuita e metodo."
+  },
+  {
+   "slug": "parlareinglese",
+   "nome": "Parlareinglese",
+   "page_id": "501505509722603",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "Creator con metodo",
+   "attivo": true,
+   "nota": "Abbonamento, 'sbloccare l'inglese'."
+  },
+  {
+   "slug": "edusogno",
+   "nome": "Edusogno",
+   "page_id": "2296041657275391",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Scuole e corsi online",
+   "attivo": true,
+   "nota": "Pagina che ora si chiama 'isaac__show': primo per inserzioni sulle parole del settore, test di livello + call gratuita, anche challenge."
+  },
+  {
+   "slug": "get-on-board",
+   "nome": "Get On Board",
+   "page_id": "102880222700807",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Scuole e corsi online",
+   "attivo": true,
+   "nota": "Corsi online con madrelingua, leva prezzo (da 6,99 euro a lezione)."
+  },
+  {
+   "slug": "my-english-school",
+   "nome": "My English School",
+   "page_id": "185911454811813",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Scuole e corsi online",
+   "attivo": true,
+   "nota": "Scuola online e in sede, molto attiva su Meta."
+  },
+  {
+   "slug": "aba-english",
+   "nome": "ABA English",
+   "page_id": "22689541360",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Scuole e corsi online",
+   "attivo": true,
+   "nota": "Corso online con film e certificato."
+  },
+  {
+   "slug": "english-lesson-service",
+   "nome": "English Lesson Service",
+   "page_id": "110577122609826",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "Scuole e corsi online",
+   "attivo": true,
+   "nota": "Lezioni online da zero."
+  },
+  {
+   "slug": "burlington",
+   "nome": "Burlington English",
+   "page_id": "108755675246184",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "Scuole e corsi online",
+   "attivo": true,
+   "nota": "Corsi e certificazioni per adulti."
+  },
+  {
+   "slug": "royal-language-academy",
+   "nome": "Royal Language Academy",
+   "page_id": "143023188886654",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "Scuole e corsi online",
+   "attivo": true,
+   "nota": "Corsi e certificazioni."
+  },
+  {
+   "slug": "master-english",
+   "nome": "Master English",
+   "page_id": "639268059266328",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "App con AI",
+   "attivo": true,
+   "nota": "Programma online/app per parlare a livello avanzato, creativita' con avatar AI."
+  },
+  {
+   "slug": "praktika",
+   "nome": "Praktika",
+   "page_id": "104781132385804",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "App con AI",
+   "attivo": true,
+   "nota": "App con avatar AI: migliaia di inserzioni nel mondo."
+  },
+  {
+   "slug": "talkpal",
+   "nome": "Talkpal",
+   "page_id": "101193406404851",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "App con AI",
+   "attivo": true,
+   "nota": "Tutor AI per conversazione."
+  },
+  {
+   "slug": "beespeaker",
+   "nome": "BeeSpeaker",
+   "page_id": "553451331193970",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "App con AI",
+   "attivo": true,
+   "nota": "App per parlare inglese, catalogo dinamico."
+  },
+  {
+   "slug": "ewa",
+   "nome": "EWA",
+   "page_id": "165004157332215",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "App con AI",
+   "attivo": true,
+   "nota": "App lingue con libri e film."
+  },
+  {
+   "slug": "loora",
+   "nome": "Loora",
+   "page_id": "105478174979714",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "App con AI",
+   "attivo": true,
+   "nota": "Tutor AI di conversazione."
+  },
+  {
+   "slug": "langla",
+   "nome": "Langla",
+   "page_id": "178961648628431",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "App con AI",
+   "attivo": true,
+   "nota": "Tutor AI."
+  },
+  {
+   "slug": "langla-2",
+   "nome": "Langla",
+   "page_id": "930977670096450",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "App con AI",
+   "attivo": true,
+   "nota": "Seconda pagina Langla: si somma."
+  },
+  {
+   "slug": "preply",
+   "nome": "Preply",
+   "page_id": "716282765153594",
+   "mercato": "IT",
+   "tier": "diretto",
+   "tipo": "Tutor 1:1 e piattaforme",
+   "attivo": true,
+   "nota": "Marketplace tutor 1:1, centinaia di inserzioni."
+  },
+  {
+   "slug": "cambly",
+   "nome": "Cambly",
+   "page_id": "324430147665127",
+   "mercato": "IT",
+   "tier": "indiretto",
+   "tipo": "Tutor 1:1 e piattaforme",
+   "attivo": true,
+   "nota": "Conversazione 1:1 con madrelingua."
+  },
+  {
+   "slug": "novakid",
+   "nome": "Novakid",
+   "page_id": "113440130305116",
+   "mercato": "IT",
+   "tier": "adiacente",
+   "tipo": "Tutor 1:1 e piattaforme",
+   "attivo": true,
+   "nota": "Inglese online per bambini: compra le stesse parole, target genitori."
+  },
+  {
+   "slug": "ef-italia",
+   "nome": "EF Italia",
+   "page_id": "271755500610",
+   "mercato": "IT",
+   "tier": "adiacente",
+   "tipo": "Scuole e corsi online",
+   "attivo": true,
+   "nota": "Viaggi studio e corsi all'estero."
+  }
+ ]
+}
